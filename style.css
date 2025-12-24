@@ -1,0 +1,31 @@
+*{margin:0; padding:0;}
+
+#canvas1{
+    
+    position: absolute;
+}
+
+.controls{
+    position: absolute;
+    z-index: 100;
+}
+
+img{
+    display: none;
+}
+
+button{
+    padding: 10px;
+    font-size: 40px;
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    background-color: black;
+    border-radius: 20px;
+    border: none;
+    transition: 0.3s;
+}
+button:hover{
+    color: black;
+    background-color: white;
+}
